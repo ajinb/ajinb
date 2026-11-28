@@ -17,13 +17,13 @@ Every repository here is runnable, tested and tied to a paper, a book chapter or
 
 ## Research artifacts
 
-Code and data behind my papers. Each reproduces its paper's results from a clean checkout.
+Code and data behind my papers. Each reproduces its paper's results from a clean checkout. Full text of the self-published preprints, with citation metadata: **[ajinb.github.io/research](https://ajinb.github.io/research/)**.
 
 | Repository | Companion to | What it shows |
 |---|---|---|
 | [`mcp-schema-drift`](https://github.com/ajinb/mcp-schema-drift) | *Pinning the Version Is Not Pinning the Tools: Deployment-Induced Schema Loss in MCP Servers* | Of 116 working release-pairs of the official MCP servers, 18 advertise different tool schemas depending on dependency resolution — 17 with every schema emptied. Ships `mcp-surface`, a CLI and GitHub Action that catches it |
-| [`remediation-stability-sim`](https://github.com/ajinb/remediation-stability-sim) | *Stable by Design: A Control-Theoretic Account of AI-Driven Self-Healing Remediation Loops* | Dead-time alone flips a correct-by-construction remediation loop into oscillation; the settle/diverge frontier follows a delay–gain product law. [DOI 10.5281/zenodo.22786822](https://doi.org/10.5281/zenodo.22786822) |
-| [`autonomy-budget`](https://github.com/ajinb/autonomy-budget) | *Error Budgets for Autonomy: SLO-Driven Authority Management for Autonomous AI Operators* | Error-budget semantics for agent authority: a blast-radius-weighted budget and a fast-down/slow-up authority ladder |
+| [`remediation-stability-sim`](https://github.com/ajinb/remediation-stability-sim) | [*Stable by Design: A Control-Theoretic Account of AI-Driven Self-Healing Remediation Loops*](https://ajinb.github.io/research/stable-by-design-remediation-loops/) | Dead-time alone flips a correct-by-construction remediation loop into oscillation; the settle/diverge frontier follows a delay–gain product law. [DOI 10.5281/zenodo.22786822](https://doi.org/10.5281/zenodo.22786822) |
+| [`autonomy-budget`](https://github.com/ajinb/autonomy-budget) | [*Error Budgets for Autonomy: SLO-Driven Authority Management for Autonomous AI Operators*](https://ajinb.github.io/research/error-budgets-for-autonomy/) | Error-budget semantics for agent authority: a blast-radius-weighted budget and a fast-down/slow-up authority ladder |
 | [`mcp-chaos`](https://github.com/ajinb/mcp-chaos) | *The Tool-Call Plane: An Operational Reliability Model for MCP-Based Agent Infrastructure* | Fault injection and reliability SLIs for agent tool use |
 
 ## MCP and agent infrastructure
